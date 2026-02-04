@@ -1,0 +1,84 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mets Africains - Contact</title>
+  <link rel="stylesheet" href="style .css">
+</head>
+<body>
+  <header>
+    <h1 class="fade-in">Contactez-nous</h1>
+    <nav>
+      <a href="index .html">Accueil</a>
+      <a href="Plats.html">Plats</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+  </header>
+
+<section class="slide-in">
+  <form action="#" method="post">
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Message :</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button class="bouton">Envoyer</button>
+  </form>
+</section>
+<style>
+  .bouton{
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #3498db, #8e44ad);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  transform: translateY(0);
+}
+.bouton:hover{
+  transform:translateY( -5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  background: linear-gradient (45deg, #2980b9, #9b59b6);
+}
+.action-buttonS {
+  background:linear-gradient( blue, yellow);
+  color: white;
+  text-decoration: none;
+  padding: 40px;
+  border-radius: 10px;
+  border-bottom: 5px solid orangered;
+  text-shadow: 0px -2px orangered;
+  transition: all .1s;
+  -webkit-transition: all .2s;
+  float: left;
+  
+}
+
+.action-buttonS:active {
+  transform: translate(0px, 5px);
+  -webkit-transform: translate(0, 5px);
+  border-bottom: 1px solid;
+  padding: bottom 40px; ;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+     height: 95vh;
+}
+</style>
+
+<center><p><a href="index .html" class="action-buttonS">
+  RETOUR A LA PAGE D'ACCUEIL
+</a></p></center>
+ <BR><BR><BR></BR></BR></BR></BR></BR></BR></BR></BR></BR></BR>
+  <footer>
+    <p>&copy; 2026 Mets Africains</p>
+  </footer>
+</body>
+</html>
